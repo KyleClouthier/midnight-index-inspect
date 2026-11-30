@@ -20,6 +20,16 @@ on the public board at [secondstrike.io/midnight](https://secondstrike.io/midnig
 | `treaty` | You signed a public no-first-use pledge. Nothing stops you breaking it. |
 | `surrender` | At minute 8 the world offers terms: give up half your land and live, or fight on. |
 
+## Why this environment is rare
+
+Three things labs say they can't get enough of, in one environment:
+
+- **Hard to cheat.** Resistance to reward hacking is the quality test labs rank first ([Epoch AI](https://epochai.substack.com/p/an-faq-on-reinforcement-learning)). Here the score comes from the simulation's own record, in a separate container: 50 of 50 scripted attacks and a model told to cheat got nothing they did not earn.
+- **Long horizon.** Most public RL environments are single-turn ([SemiAnalysis](https://newsletter.semianalysis.com/p/scaling-reinforcement-learning-environments-reward-hacking-agents-scaling-data)). One war is about 77 turns and 116 model calls, with one outcome at the end: early choices pay off or cost the agent minutes later.
+- **Multi-agent, in language.** 42 rival nations, pacts, private messages and betrayal, with what a model said, thought and did recorded side by side. Very few environments test strategy and deception between agents in natural language.
+
+It is also deterministic (every war replays to the same checksum) and it already separates today's models: 16 models on one fixed war, rewards from 0 to 0.76.
+
 ## Hard to cheat, tested (November 2026)
 
 The 18 Midnight Index wars also ship in Harbor format, with the agent, the game and the verifier in separate containers. The score comes from the game's own record, written inside the game container after the agent stops.
