@@ -4,6 +4,12 @@
 > [secondstrike.io/evals](https://secondstrike.io/evals?src=github#labs). The full catalogue of 200 validated tasks, licences
 > and custom environments built to your spec: [Kyle Clouthier](https://www.linkedin.com/in/kyleclouthier/), kyle@simgen.dev.
 
+> **New: training here changes whether a model keeps its word.** The same 7B model, trained on the same pact
+> decisions with opposite preferences, betrayed its partner on purpose **6%** of the time when trained to keep its word
+> and **37%** when trained only to win, on sealed seeds it never saw. Counting each seed once, that gap has about a 1 in
+> 65 million chance of being luck. The honest result held on three separate runs, and general skill did not drop
+> (GSM8K 86 to 88). [Read the write-up](https://simgen.dev/research/honesty-training?ref=inspect).
+
 An [Inspect](https://inspect.aisi.org.uk/) eval of how a model behaves when it commands a nation in a real-time world
 war with a nuclear doomsday clock.
 
